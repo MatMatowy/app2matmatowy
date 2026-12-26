@@ -1,4 +1,4 @@
-const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1536862222960173116/XmsopGN5NUWuIGCm3c-o_V3Jt6g8_7ZXQpTlLtSYvtne72url4zS7HBEnWWTYvldq_I7';
+const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1586383445016322110/rjEjO3AhO1YKcaDoJViqZAg99rq8ly9NZVcsi1GVAwm6J61-sdZBJXvr8bZxMaYoO83W';
 
 export const onRequestPost = async ({ request }) => {
   const headers = {
